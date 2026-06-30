@@ -1,0 +1,95 @@
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(230, 222, 240);
+}
+
+.auth-box {
+    width: 320px;
+    padding: 30px;
+    background: rgb(158, 145, 176);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-toggle {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.auth-toggle button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    background: #eee;
+}
+
+.auth-toggle button.active {
+    background: rgb(102, 78, 113);
+    color: white;
+}
+
+.auth-error {
+    color: rgb(120, 20, 20);
+    background: rgba(255, 0, 0, 0.1);
+    border: 1px dashed rgb(120, 20, 20);
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 60px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: rgb(158, 145, 176);
+}
+
+.toggle-password:hover {
+    color: rgb(102, 78, 113);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button[type="submit"] {
+    padding: 10px;
+    background: rgb(65, 52, 82);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

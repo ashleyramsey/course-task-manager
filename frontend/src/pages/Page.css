@@ -1,0 +1,60 @@
+.text {
+    color: rgb(65, 52, 82);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.background {
+    background: rgb(230, 222, 240);
+    min-height: 100vh;
+    min-width: 100vw;
+}
+
+.top-buttons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    display: flex;
+    gap: 10px;
+}
+
+.home-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+
+    background: rgb(116, 103, 135);
+    color: white;
+    cursor: pointer;
+}
+
+.home-button:hover {
+    background: rgb(65, 52, 82);
+}
+
+.logout-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+
+    background: rgb(116, 103, 135);
+    color: white;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background: rgb(65, 52, 82);
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+#root {
+    min-height: 100vh;
+    width: 100%;
+}
