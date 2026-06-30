@@ -1,5 +1,5 @@
 
-# Project Title
+# Course Task Manager
 
 This is a full-stack academic tracking application designed to help students manage their courses, assignments, and grades in one place. Users can create courses, add assignments with due dates and weight values, and automatically calculate their current and projected grades.
 
